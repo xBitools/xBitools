@@ -12,13 +12,11 @@ Batch generate wallets, check balances, transfer & sweep assets, manage approval
 **Bitools** 是一款多链区块链一站式工具箱，专注简化和优化您的加密货币操作。  
 支持批量生成钱包地址、余额查询、TRX/ETH 转账、资产归集、授权管理、多签地址等功能，安全高效，开箱即用。
 
----
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-bitools.pro-blue)](https://bitools.pro)
 [![Multi-Chain](https://img.shields.io/badge/Multi--Chain-SOL%20%7C%20TRX%20%7C%20ETH%20%7C%20BNB%20%7C%20BASE%20%7C%20ARB-orange)](https://bitools.pro)
 
----
 
 ## 📖 Overview
 
