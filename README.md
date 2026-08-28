@@ -1,6 +1,18 @@
-# Bitools
+# Bitools - All-in-One Multi-Chain Blockchain Toolbox
 
-**All-in-One Multi-Chain Blockchain Toolbox**
+**All-in-One Multi-Chain Blockchain Toolbox**  
+**全链通用 · 批量操作 · 安全高效 · 一键搞定**
+
+
+### 🚀 English  
+**Bitools** is an all-in-one multi-chain blockchain toolbox that simplifies and optimizes your cryptocurrency operations.  
+Batch generate wallets, check balances, transfer & sweep assets, manage approvals, and handle multi-sig — all in one place.
+
+### 🇨🇳 中文  
+**Bitools** 是一款多链区块链一站式工具箱，专注简化和优化您的加密货币操作。  
+支持批量生成钱包地址、余额查询、TRX/ETH 转账、资产归集、授权管理、多签地址等功能，安全高效，开箱即用。
+
+---
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-bitools.pro-blue)](https://bitools.pro)
