@@ -42,14 +42,14 @@ Supported chains include **Solana (SOL)**, **TRON (TRX)**, **Ethereum (ETH)**, *
 
 ## 🛠️ Supported Chains & Tools
 
-| Chain          | Repository                          | Key Tools                              |
-|----------------|-------------------------------------|----------------------------------------|
-| **Solana**     | [solana-tools](https://github.com/xBitools/solana-tools) | Wallet Gen, Bulk Transfer, Sweeper, Multisig |
-| **TRON**       | [trx-tools](https://github.com/xBitools/trx-tools)       | TRX/USDT Batch Tools, 归集, 多签, 靓号     |
-| **Ethereum**   | [eth-tools](https://github.com/xBitools/eth-tools)       | ETH/ERC20 Tools, Approval Detection    |
-| **Arbitrum**   | [arb-tools](https://github.com/xBitools/arb-tools)       | ARB Batch Tools, Authorization, Multisig |
-| **BNB Chain**  | [bnb-tools](https://github.com/xBitools/bnb-tools)       | Coming Soon                            |
-| **Base**       | [base-tools](https://github.com/xBitools/base-tools)     | Coming Soon                            |
+| Chain          | Repository                          | Status     | Key Tools                                      |
+|----------------|-------------------------------------|------------|------------------------------------------------|
+| **Solana**     | [solana-tools](https://github.com/xBitools/solana-tools) | ✅ Ready   | Wallet Gen, Bulk Transfer, Sweeper, Multisig  |
+| **TRON**       | [trx-tools](https://github.com/xBitools/trx-tools)       | ✅ Ready   | TRX/USDT Batch Tools, 归集, 多签, 靓号           |
+| **Ethereum**   | [eth-tools](https://github.com/xBitools/eth-tools)       | ✅ Ready   | ETH/ERC20 Tools, Approval Detection            |
+| **Arbitrum**   | [arb-tools](https://github.com/xBitools/arb-tools)       | ✅ Ready   | ARB Batch Tools, Authorization, Multisig       |
+| **BNB Chain**  | [bnb-tools](https://github.com/xBitools/bnb-tools)       | ✅ Ready   | BNB/BEP20 Batch Tools, Sweeper, Multisig       |
+| **Base**       | [base-tools](https://github.com/xBitools/base-tools)     | ✅ Ready   | Base Batch Tools, Authorization, Vanity        |
 
 ---
 
@@ -60,6 +60,8 @@ Supported chains include **Solana (SOL)**, **TRON (TRX)**, **Ethereum (ETH)**, *
 - **TRX Tools**: [github.com/xBitools/trx-tools](https://github.com/xBitools/trx-tools)
 - **ETH Tools**: [github.com/xBitools/eth-tools](https://github.com/xBitools/eth-tools)
 - **ARB Tools**: [github.com/xBitools/arb-tools](https://github.com/xBitools/arb-tools)
+- **BNB Tools**: [github.com/xBitools/bnb-tools](https://github.com/xBitools/bnb-tools)
+- **Base Tools**: [github.com/xBitools/base-tools](https://github.com/xBitools/base-tools)
 
 ---
 
