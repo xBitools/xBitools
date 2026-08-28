@@ -1,2 +1,93 @@
-# bitools
-Bitools — All-in-One Multi-Chain Blockchain Toolbox. Batch wallet generation, bulk transfer, balance checker, wallet sweeper, authorization detection, multisig &amp; vanity address tools for Solana, TRON, Ethereum, BNB, Base, Arbitrum and more. | 一站式多链区块链工具箱 | bitools.pro
+# Bitools
+
+**All-in-One Multi-Chain Blockchain Toolbox**
+
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Website](https://img.shields.io/badge/Website-bitools.pro-blue)](https://bitools.pro)
+[![Multi-Chain](https://img.shields.io/badge/Multi--Chain-SOL%20%7C%20TRX%20%7C%20ETH%20%7C%20BNB%20%7C%20BASE%20%7C%20ARB-orange)](https://bitools.pro)
+
+---
+
+## 📖 Overview
+
+**Bitools** is the ultimate multi-chain blockchain toolbox designed to simplify and optimize cryptocurrency operations for Web3 users, developers and wallet operators.
+
+We focus on solving the most common pain points in daily blockchain management:
+
+- Batch create wallets
+- Batch transfer
+- Batch balance checking
+- Wallet sweeping (collection)
+- Authorization detection & revoke
+- Multisig wallet management
+- Vanity (custom) wallet generation
+- Multi-chain asset management
+
+Supported chains include **Solana (SOL)**, **TRON (TRX)**, **Ethereum (ETH)**, **BNB Chain**, **Base**, **Arbitrum (ARB)** and more.
+
+---
+
+## ✨ Core Features — Solving Real User Pain Points
+
+- 🔑 **Batch Create Wallets** — Quickly generate hundreds of wallets across multiple chains
+- 💸 **Batch Transfer** — Send native tokens or stablecoins to multiple addresses efficiently
+- 📊 **Batch Balance Checker** — Check balances across all your wallets in one place
+- 🧹 **Wallet Sweeping (归集)** — Automatically consolidate assets from multiple wallets
+- 🔍 **Authorization Detection** — Detect and revoke risky token approvals
+- 👥 **Multisig Support** — Create and manage multi-signature wallets
+- ✨ **Vanity Wallet (靓号)** — Generate customized addresses
+- 🌐 **Multi-Chain Asset Management** — Unified tools for SOL, TRX, ETH, BNB, BASE, ARB and beyond
+
+---
+
+## 🛠️ Supported Chains & Tools
+
+| Chain          | Repository                          | Key Tools                              |
+|----------------|-------------------------------------|----------------------------------------|
+| **Solana**     | [solana-tools](https://github.com/xBitools/solana-tools) | Wallet Gen, Bulk Transfer, Sweeper, Multisig |
+| **TRON**       | [trx-tools](https://github.com/xBitools/trx-tools)       | TRX/USDT Batch Tools, 归集, 多签, 靓号     |
+| **Ethereum**   | [eth-tools](https://github.com/xBitools/eth-tools)       | ETH/ERC20 Tools, Approval Detection    |
+| **Arbitrum**   | [arb-tools](https://github.com/xBitools/arb-tools)       | ARB Batch Tools, Authorization, Multisig |
+| **BNB Chain**  | [bnb-tools](https://github.com/xBitools/bnb-tools)       | Coming Soon                            |
+| **Base**       | [base-tools](https://github.com/xBitools/base-tools)     | Coming Soon                            |
+
+---
+
+## 🚀 Quick Links
+
+- **Official Website**: [https://bitools.pro](https://bitools.pro)
+- **Solana Tools**: [github.com/xBitools/solana-tools](https://github.com/xBitools/solana-tools)
+- **TRX Tools**: [github.com/xBitools/trx-tools](https://github.com/xBitools/trx-tools)
+- **ETH Tools**: [github.com/xBitools/eth-tools](https://github.com/xBitools/eth-tools)
+- **ARB Tools**: [github.com/xBitools/arb-tools](https://github.com/xBitools/arb-tools)
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+  <img src="./dashboard.png" width="100%" alt="Bitools Dashboard"/>
+  <br/>
+  <em>Multi-Chain Dashboard</em>
+</div>
+
+---
+
+## 🌟 Why Bitools?
+
+Most blockchain tools only support one chain or require complex setup.  
+Bitools provides a **unified, simple and powerful** experience across major chains, helping you:
+
+- Save massive time on repetitive tasks
+- Reduce operational errors
+- Improve asset security
+- Manage large numbers of wallets efficiently
+
+---
+
+## 📦 Installation (Example)
+
+```bash
+git clone https://github.com/xBitools/bitools.git
+cd bitools
+npm install
