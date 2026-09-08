@@ -1,4 +1,4 @@
-# Bitools - All-in-One Multi-Chain Blockchain Toolbox
+# Bitools - Multi-Chain Blockchain & Wallet Tools
 
 **All-in-One Multi-Chain Blockchain Toolbox**  
 **全链通用 · 批量操作 · 安全高效 · 一键搞定**
@@ -55,10 +55,10 @@ Supported chains include **Solana (SOL)**, **TRON (TRX)**, **Ethereum (ETH)**, *
 | Chain          | Repository                          | Status     | Key Tools                                      |
 |----------------|-------------------------------------|------------|------------------------------------------------|
 | **Solana**     | [solana-tools](https://github.com/xBitools/solana-tools) | ✅ Ready   | Wallet Gen, Bulk Transfer, Sweeper, Multisig  |
-| **TRON**       | [trx-tools](https://github.com/xBitools/trx-tools)       | ✅ Ready   | TRX/USDT Batch Tools, 归集, 多签, 靓号           |
-| **Ethereum**   | [eth-tools](https://github.com/xBitools/eth-tools)       | ✅ Ready   | ETH/ERC20 Tools, Approval Detection            |
-| **Arbitrum**   | [arb-tools](https://github.com/xBitools/arb-tools)       | ✅ Ready   | ARB Batch Tools, Authorization, Multisig       |
-| **BNB Chain**  | [bnb-tools](https://github.com/xBitools/bnb-tools)       | ✅ Ready   | BNB/BEP20 Batch Tools, Sweeper, Multisig       |
+| **TRON**       | [tron-tools](https://github.com/xBitools/tron-tools)       | ✅ Ready   | TRX/USDT Batch Tools, 归集, 多签, 靓号           |
+| **Ethereum**   | [ethereum-tools](https://github.com/xBitools/ethereum-tools)       | ✅ Ready   | ETH/ERC20 Tools, Approval Detection            |
+| **Arbitrum**   | [arbitrum-tools](https://github.com/xBitools/arbitrum-tools)       | ✅ Ready   | ARB Batch Tools, Authorization, Multisig       |
+| **BNB Chain**  | [bnb-chain-tools](https://github.com/xBitools/bnb-chain-tools)       | ✅ Ready   | BNB/BEP20 Batch Tools, Sweeper, Multisig       |
 | **Base**       | [base-tools](https://github.com/xBitools/base-tools)     | ✅ Ready   | Base Batch Tools, Authorization, Vanity        |
 
 ---
@@ -67,10 +67,10 @@ Supported chains include **Solana (SOL)**, **TRON (TRX)**, **Ethereum (ETH)**, *
 
 - **Official Website**: [https://bitools.pro](https://bitools.pro)
 - **Solana Tools**: [github.com/xBitools/solana-tools](https://github.com/xBitools/solana-tools)
-- **TRX Tools**: [github.com/xBitools/trx-tools](https://github.com/xBitools/trx-tools)
-- **ETH Tools**: [github.com/xBitools/eth-tools](https://github.com/xBitools/eth-tools)
-- **ARB Tools**: [github.com/xBitools/arb-tools](https://github.com/xBitools/arb-tools)
-- **BNB Tools**: [github.com/xBitools/bnb-tools](https://github.com/xBitools/bnb-tools)
+- **TRX Tools**: [github.com/xBitools/tron-tools](https://github.com/xBitools/tron-tools)
+- **ETH Tools**: [github.com/xBitools/ethereum-tools](https://github.com/xBitools/ethereum-tools)
+- **ARB Tools**: [github.com/xBitools/arbitrum-tools](https://github.com/xBitools/arbitrum-tools)
+- **BNB Tools**: [github.com/xBitools/bnb-chain-tools](https://github.com/xBitools/bnb-chain-tools)
 - **Base Tools**: [github.com/xBitools/base-tools](https://github.com/xBitools/base-tools)
 
 ---
